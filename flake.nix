@@ -55,7 +55,7 @@
                 pkgs.golines
                 pkgs.gotest
                 pkgs.gopls
-                pkgs.nilaway
+                # pkgs.nilaway
                 pkgs.govulncheck
                 pkgs.air
               ]
